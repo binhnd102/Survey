@@ -1,0 +1,23 @@
+[
+  {
+    "id": "evaluation-engineering",
+    "title": "Survey: Evaluation Engineering",
+    "date": "2026-12-27",
+    "tags": ["survey", "evaluation-engineering", "llm-evals"],
+    "path": "./surveys/evaluation-engineering.md"
+  },
+  {
+    "id": "context-engineering",
+    "title": "Survey: Context Engineering for AI Agents",
+    "date": "2026-12-26",
+    "tags": ["survey", "agents", "context-engineering"],
+    "path": "./surveys/context-engineering.md"
+  },
+  {
+    "id": "test-time-compute",
+    "title": "Survey: Test-Time Compute Scaling",
+    "date": "2026-12-25",
+    "tags": ["survey", "inference", "reasoning"],
+    "path": "./surveys/test-time-compute.md"
+  }
+]
