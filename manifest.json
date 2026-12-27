@@ -19,5 +19,12 @@
     "date": "2026-12-25",
     "tags": ["survey", "inference", "reasoning"],
     "path": "./surveys/test-time-compute.md"
+  },
+  {
+  "id": "glm-4-5-arc-foundation-models",
+  "title": "Survey: GLM-4.5 — Kiến trúc, Huấn luyện & Hạ tầng RL cho Mô hình Nền tảng Hợp nhất (ARC)",
+  "date": "2026-12-27",
+  "tags": ["survey", "glm-4-5", "moe", "llm-architecture", "post-training", "agentic-rl"],
+  "file": "./surveys/glm-4-5-arc-foundation-models.md"
   }
 ]
